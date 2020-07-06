@@ -1,1 +1,4 @@
-Welcome to the rCore-Tutorial wiki!
+## RISC-V规范中的一些简写
+- Reserved Writes Preserve Values, Reads Ignore Values (WPRI)
+- Write/Read Only Legal Values (WLRL)
+- Write Any Values, Reads Legal Values (WARL)
